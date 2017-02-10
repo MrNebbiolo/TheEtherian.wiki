@@ -1,7 +1,11 @@
 # TheEtherian
+
 List of Slack Channels and Volunteers
+
 Post Date: 2/12/2017 or 2/13/2017
+
 List of Dapps/Channels:
+
 1) Akasha
 
 2) Digix
